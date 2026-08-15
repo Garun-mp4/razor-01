@@ -72,6 +72,8 @@
   --accent-brass: #c58a4e;
   --accent-brass-light: #e2b77d;
   --accent-dark: #19120b;
+  --success: #83a987;
+  --success-surface: #162018;
   --font-display: 'Playfair Display', Georgia, serif;
   --font-body: 'Funnel Sans', system-ui, sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Consolas, monospace;

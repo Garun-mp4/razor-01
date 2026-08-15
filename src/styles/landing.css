@@ -747,8 +747,9 @@ textarea.form-input {
 }
 
 .form-status--success {
-  border-color: var(--accent-brass);
-  color: var(--accent-brass-light);
+  border-color: var(--success);
+  background: var(--success-surface);
+  color: var(--success);
 }
 
 .form-status--error {
@@ -764,6 +765,10 @@ textarea.form-input {
   color: var(--accent-brass-light);
   font-family: var(--font-mono);
   font-size: inherit;
+}
+
+.form-status--success .form-reset {
+  color: var(--success);
 }
 
 .honeypot {
