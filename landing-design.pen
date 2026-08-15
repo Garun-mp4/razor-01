@@ -1,0 +1,5214 @@
+{
+  "version": "2.17",
+  "children": [
+    {
+      "type": "frame",
+      "id": "n716O",
+      "x": 0,
+      "y": 0,
+      "name": "00 / RAZOR DESIGN SYSTEM",
+      "clip": true,
+      "width": 1440,
+      "height": 1120,
+      "fill": "$bg-ink",
+      "layout": "vertical",
+      "gap": 48,
+      "padding": [
+        64,
+        80,
+        80,
+        80
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "A1T2u",
+          "name": "DS / Header",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "e9fZk",
+              "name": "DS / Header / Title",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Ne28k",
+                  "name": "DS / Header / Eyebrow",
+                  "fill": "$accent-brass",
+                  "content": "RAZOR / 01  ·  DESIGN SYSTEM",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 11,
+                  "fontWeight": "500",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "Ds2s9",
+                  "name": "DS / Header / Title",
+                  "fill": "$text-primary",
+                  "content": "A quiet object with an edge.",
+                  "fontFamily": "$font-display",
+                  "fontSize": 48,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "Xgn7N",
+                  "name": "DS / Header / Subtitle",
+                  "fill": "$text-secondary",
+                  "content": "Dark artisan editorial / responsive foundations / v1.0",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zXkPd",
+              "name": "DS / Header / Meta",
+              "layout": "vertical",
+              "gap": 6,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "TlBiW",
+                  "name": "DS / Header / Mode",
+                  "fill": "$text-muted",
+                  "content": "MODE  /  DARK",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.6
+                },
+                {
+                  "type": "text",
+                  "id": "QY85p",
+                  "name": "DS / Header / Breakpoints",
+                  "fill": "$text-muted",
+                  "content": "1440  ·  1024  ·  390",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "Fvr9P",
+          "name": "DS / Header Rule",
+          "fill": "$line-subtle",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "qYtqw",
+          "name": "DS / Colors",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 18,
+          "children": [
+            {
+              "type": "text",
+              "id": "bAwcf",
+              "name": "DS / Colors / Label",
+              "fill": "$accent-brass",
+              "content": "01  /  COLOR SYSTEM",
+              "fontFamily": "$font-mono",
+              "fontSize": 11,
+              "fontWeight": "normal",
+              "letterSpacing": 1.8
+            },
+            {
+              "type": "frame",
+              "id": "E0qZr",
+              "name": "DS / Colors / Swatches",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "U6a8aI",
+                  "name": "DS / Color / BG / INK",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 9,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "vnCSk",
+                      "name": "DS / Color / BG / INK / Sample",
+                      "fill": "$bg-ink",
+                      "width": "fill_container",
+                      "height": 72
+                    },
+                    {
+                      "type": "text",
+                      "id": "CsJX0",
+                      "name": "DS / Color / BG / INK / Name",
+                      "fill": "$text-secondary",
+                      "content": "BG / INK",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "Tmdil",
+                      "name": "DS / Color / BG / INK / Hex",
+                      "fill": "$text-muted",
+                      "content": "#0A0B0A",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "U1Lf8g",
+                  "name": "DS / Color / SURFACE / 01",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 9,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "iLi7p",
+                      "name": "DS / Color / SURFACE / 01 / Sample",
+                      "fill": "$surface-1",
+                      "width": "fill_container",
+                      "height": 72
+                    },
+                    {
+                      "type": "text",
+                      "id": "csW74",
+                      "name": "DS / Color / SURFACE / 01 / Name",
+                      "fill": "$text-secondary",
+                      "content": "SURFACE / 01",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "A0aAvj",
+                      "name": "DS / Color / SURFACE / 01 / Hex",
+                      "fill": "$text-muted",
+                      "content": "#111412",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "X6az8",
+                  "name": "DS / Color / SURFACE / 02",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 9,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "w2VPn",
+                      "name": "DS / Color / SURFACE / 02 / Sample",
+                      "fill": "$surface-2",
+                      "width": "fill_container",
+                      "height": 72
+                    },
+                    {
+                      "type": "text",
+                      "id": "Jj2je",
+                      "name": "DS / Color / SURFACE / 02 / Name",
+                      "fill": "$text-secondary",
+                      "content": "SURFACE / 02",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ec2xl",
+                      "name": "DS / Color / SURFACE / 02 / Hex",
+                      "fill": "$text-muted",
+                      "content": "#171A17",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "H9BDhV",
+                  "name": "DS / Color / SURFACE / 03",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 9,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "zyalo",
+                      "name": "DS / Color / SURFACE / 03 / Sample",
+                      "fill": "$surface-3",
+                      "width": "fill_container",
+                      "height": 72
+                    },
+                    {
+                      "type": "text",
+                      "id": "acybF",
+                      "name": "DS / Color / SURFACE / 03 / Name",
+                      "fill": "$text-secondary",
+                      "content": "SURFACE / 03",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "IVCtI",
+                      "name": "DS / Color / SURFACE / 03 / Hex",
+                      "fill": "$text-muted",
+                      "content": "#20241F",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "x2NQd",
+                  "name": "DS / Color / TEXT / PRIMARY",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 9,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "ZHizs",
+                      "name": "DS / Color / TEXT / PRIMARY / Sample",
+                      "fill": "$text-primary",
+                      "width": "fill_container",
+                      "height": 72
+                    },
+                    {
+                      "type": "text",
+                      "id": "Y9fzRg",
+                      "name": "DS / Color / TEXT / PRIMARY / Name",
+                      "fill": "$text-secondary",
+                      "content": "TEXT / PRIMARY",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "LmzcR",
+                      "name": "DS / Color / TEXT / PRIMARY / Hex",
+                      "fill": "$text-muted",
+                      "content": "#F2EEE6",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "W1hiA",
+                  "name": "DS / Color / TEXT / MUTED",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 9,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "vAhOr",
+                      "name": "DS / Color / TEXT / MUTED / Sample",
+                      "fill": "$text-muted",
+                      "width": "fill_container",
+                      "height": 72
+                    },
+                    {
+                      "type": "text",
+                      "id": "hfm8S",
+                      "name": "DS / Color / TEXT / MUTED / Name",
+                      "fill": "$text-secondary",
+                      "content": "TEXT / MUTED",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZhGTJ",
+                      "name": "DS / Color / TEXT / MUTED / Hex",
+                      "fill": "$text-muted",
+                      "content": "#777A73",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YQf2x",
+                  "name": "DS / Color / ACCENT / BRASS",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 9,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "V92aB6",
+                      "name": "DS / Color / ACCENT / BRASS / Sample",
+                      "fill": "$accent-brass",
+                      "width": "fill_container",
+                      "height": 72
+                    },
+                    {
+                      "type": "text",
+                      "id": "eoijU",
+                      "name": "DS / Color / ACCENT / BRASS / Name",
+                      "fill": "$text-secondary",
+                      "content": "ACCENT / BRASS",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "vKIwC",
+                      "name": "DS / Color / ACCENT / BRASS / Hex",
+                      "fill": "$text-muted",
+                      "content": "#C58A4E",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "E8sqZW",
+          "name": "DS / Type",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 18,
+          "children": [
+            {
+              "type": "text",
+              "id": "BQ5FL",
+              "name": "DS / Type / Label",
+              "fill": "$accent-brass",
+              "content": "02  /  TYPOGRAPHY",
+              "fontFamily": "$font-mono",
+              "fontSize": 11,
+              "fontWeight": "normal",
+              "letterSpacing": 1.8
+            },
+            {
+              "type": "frame",
+              "id": "R7QTA",
+              "name": "DS / Type / Scale",
+              "width": "fill_container",
+              "gap": 48,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "j1RSM",
+                  "name": "DS / Type / Display",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BAX33",
+                      "name": "DS / Type / Display / Meta",
+                      "fill": "$text-muted",
+                      "content": "DISPLAY / PLAYFAIR DISPLAY / 64",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.4
+                    },
+                    {
+                      "type": "text",
+                      "id": "rOH2u",
+                      "name": "DS / Type / Display / Sample",
+                      "fill": "$text-primary",
+                      "content": "The edge of ritual.",
+                      "lineHeight": 0.94,
+                      "fontFamily": "$font-display",
+                      "fontSize": 58,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Io2ow",
+                      "name": "DS / Type / Display / Usage",
+                      "fill": "$text-secondary",
+                      "content": "Hero headlines, section statements, product story.",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fb1gC",
+                  "name": "DS / Type / Body",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jtDVj",
+                      "name": "DS / Type / Body / Meta",
+                      "fill": "$text-muted",
+                      "content": "BODY / FUNNEL SANS / 16",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.4
+                    },
+                    {
+                      "type": "text",
+                      "id": "LUiJm",
+                      "name": "DS / Type / Body / Sample",
+                      "fill": "$text-primary",
+                      "content": "A considered object for the slow ritual of traditional shaving.",
+                      "lineHeight": 1.35,
+                      "fontFamily": "$font-body",
+                      "fontSize": 17
+                    },
+                    {
+                      "type": "text",
+                      "id": "d4kSUz",
+                      "name": "DS / Type / Body / Usage",
+                      "fill": "$text-secondary",
+                      "content": "Descriptions, supporting copy, purchase details.",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yLTNh",
+                  "name": "DS / Type / Caption",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Q8SrB0",
+                      "name": "DS / Type / Caption / Meta",
+                      "fill": "$text-muted",
+                      "content": "CAPTION / IBM PLEX MONO / 11",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.4
+                    },
+                    {
+                      "type": "text",
+                      "id": "VV35W",
+                      "name": "DS / Type / Caption / Sample",
+                      "fill": "$accent-brass",
+                      "content": "HANDMADE  ·  ONE OF ONE",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "letterSpacing": 1.6
+                    },
+                    {
+                      "type": "text",
+                      "id": "q8aGD",
+                      "name": "DS / Type / Caption / Usage",
+                      "fill": "$text-secondary",
+                      "content": "Metadata, labels, dimensions, wayfinding.",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "U6lM3",
+          "name": "DS / Components",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 18,
+          "children": [
+            {
+              "type": "text",
+              "id": "qr0UW",
+              "name": "DS / Components / Label",
+              "fill": "$accent-brass",
+              "content": "03  /  COMPONENTS",
+              "fontFamily": "$font-mono",
+              "fontSize": 11,
+              "fontWeight": "normal",
+              "letterSpacing": 1.8
+            },
+            {
+              "type": "frame",
+              "id": "IjnpN",
+              "name": "DS / Components / Showcase",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "NAjRB",
+                  "name": "DS / Components / Actions",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mzXsH",
+                      "name": "DS / Components / Actions / Label",
+                      "fill": "$text-secondary",
+                      "content": "Actions / single intent",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Mo3xH",
+                      "name": "Button / Primary",
+                      "reusable": true,
+                      "width": 232,
+                      "fill": "$accent-brass",
+                      "cornerRadius": 5,
+                      "gap": 16,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Y2pRo",
+                          "name": "Button / Primary / Label",
+                          "fill": "$accent-dark",
+                          "content": "Запросить стоимость",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q24Qn8",
+                          "name": "Button / Primary / Icon",
+                          "width": 28,
+                          "height": 28,
+                          "fill": "$accent-dark",
+                          "cornerRadius": 14,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GavQl",
+                              "x": 7,
+                              "y": 3,
+                              "name": "Button / Primary / Icon / Arrow",
+                              "fill": "$accent-brass",
+                              "content": "↗",
+                              "fontFamily": "$font-body",
+                              "fontSize": 16,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uFFQe",
+                      "name": "Button / Secondary",
+                      "reusable": true,
+                      "width": 232,
+                      "cornerRadius": 5,
+                      "stroke": "$accent-brass",
+                      "strokeWidth": 1,
+                      "gap": 16,
+                      "padding": [
+                        12,
+                        14
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "EdjrL",
+                          "name": "Button / Secondary / Label",
+                          "fill": "$text-primary",
+                          "content": "История материала",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "aoZqf",
+                          "name": "Button / Secondary / Arrow",
+                          "fill": "$accent-brass",
+                          "content": "↗",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AyiGl",
+                  "name": "DS / Components / Metadata",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "L64PQb",
+                      "name": "DS / Components / Metadata / Label",
+                      "fill": "$text-secondary",
+                      "content": "Metadata / quiet hierarchy",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fgqAW",
+                      "name": "Label / Section",
+                      "reusable": true,
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "OEwvh",
+                          "name": "Label / Section / Dot",
+                          "fill": "$accent-brass",
+                          "width": 7,
+                          "height": 7
+                        },
+                        {
+                          "type": "text",
+                          "id": "nroOL",
+                          "name": "Label / Section / Text",
+                          "fill": "$accent-brass",
+                          "content": "01  /  МАТЕРИАЛ",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 11,
+                          "fontWeight": "500",
+                          "letterSpacing": 1.8
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xN0Bf",
+                      "name": "Stat / Horizontal",
+                      "reusable": true,
+                      "width": 330,
+                      "stroke": "$line-subtle",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "padding": [
+                        0,
+                        0,
+                        10,
+                        0
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "eEjyy",
+                          "name": "Stat / Horizontal / Label",
+                          "fill": "$text-muted",
+                          "content": "В СЛОЖЕННОМ ВИДЕ",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.2
+                        },
+                        {
+                          "type": "text",
+                          "id": "tEGrC",
+                          "name": "Stat / Horizontal / Value",
+                          "fill": "$text-primary",
+                          "content": "18 см",
+                          "fontFamily": "$font-display",
+                          "fontSize": 30,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Es4f3",
+                  "name": "DS / Components / Media",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "A3LBo",
+                      "name": "DS / Components / Media / Label",
+                      "fill": "$text-secondary",
+                      "content": "Media / tactile detail",
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RG1mB",
+                      "name": "Media / Frame / Sample",
+                      "width": "fill_container",
+                      "height": 150,
+                      "fill": "$surface-2",
+                      "cornerRadius": 4,
+                      "layout": "vertical",
+                      "padding": 16,
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RpZgC",
+                          "name": "Media / Frame / Sample / Meta",
+                          "fill": "$accent-brass",
+                          "content": "IMAGE FRAME  /  16:10",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.2
+                        },
+                        {
+                          "type": "text",
+                          "id": "MxaxW",
+                          "name": "Media / Frame / Sample / Usage",
+                          "fill": "$text-secondary",
+                          "content": "Контролируемые кадры, без случайного коллажа.",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xFgOy",
+              "name": "DS / Components / Responsive",
+              "width": "fill_container",
+              "fill": "$surface-1",
+              "cornerRadius": 4,
+              "layout": "vertical",
+              "gap": 10,
+              "padding": [
+                18,
+                20
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "eFtg6",
+                  "name": "DS / Responsive / Label",
+                  "fill": "$accent-brass",
+                  "content": "04  /  RESPONSIVE RULES",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.8
+                },
+                {
+                  "type": "frame",
+                  "id": "HkYzE",
+                  "name": "DS / Responsive / DESKTOP / 1440",
+                  "width": "fill_container",
+                  "stroke": "$line-subtle",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "gap": 24,
+                  "padding": [
+                    10,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "w9zmd",
+                      "name": "DS / Responsive / DESKTOP / 1440 / Breakpoint",
+                      "fill": "$text-primary",
+                      "content": "DESKTOP / 1440",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "BCVUF",
+                      "name": "DS / Responsive / DESKTOP / 1440 / Rule",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "12-column editorial grid · hero 52 / 48 · sections 128 px vertical rhythm",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "X9zcE",
+                  "name": "DS / Responsive / TABLET / 1024",
+                  "width": "fill_container",
+                  "stroke": "$line-subtle",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "gap": 24,
+                  "padding": [
+                    10,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "AMJ9s",
+                      "name": "DS / Responsive / TABLET / 1024 / Breakpoint",
+                      "fill": "$text-primary",
+                      "content": "TABLET / 1024",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "JChgG",
+                      "name": "DS / Responsive / TABLET / 1024 / Rule",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "8-column grid · hero stacks 44 / 56 · media stays wide, type steps down",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ACMfd",
+                  "name": "DS / Responsive / MOBILE / 390",
+                  "width": "fill_container",
+                  "stroke": "$line-subtle",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "gap": 24,
+                  "padding": [
+                    10,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LFsaZ",
+                      "name": "DS / Responsive / MOBILE / 390 / Breakpoint",
+                      "fill": "$text-primary",
+                      "content": "MOBILE / 390",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "ckLbM",
+                      "name": "DS / Responsive / MOBILE / 390 / Rule",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "single column · 24 px side gutter · CTA full width · gallery becomes vertical",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "FrecC",
+      "x": 1600,
+      "y": 0,
+      "name": "01 / RAZOR LANDING / DESKTOP",
+      "width": 1440,
+      "height": 4800,
+      "fill": "$bg-ink",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "lX4Zs",
+          "name": "Desktop / Hero",
+          "width": "fill_container",
+          "height": 840,
+          "fill": "$bg-ink",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "CJZ8W",
+              "name": "Desktop / Hero / Nav",
+              "width": "fill_container",
+              "height": 92,
+              "padding": [
+                28,
+                56,
+                10,
+                56
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "MwYTb",
+                  "name": "Desktop / Nav / Brand",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WWhjm",
+                      "name": "Desktop / Nav / Brand / Mark",
+                      "fill": "$accent-brass",
+                      "content": "RZ",
+                      "fontFamily": "$font-display",
+                      "fontSize": 22,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xPPn8",
+                      "name": "Desktop / Nav / Brand / Name",
+                      "fill": "$text-primary",
+                      "content": "RAZOR / 01",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "s5BUF5",
+                  "name": "Desktop / Nav / Links",
+                  "gap": 28,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Negsb",
+                      "name": "Desktop / Nav / Link / ИСТОРИЯ",
+                      "fill": "$text-secondary",
+                      "content": "ИСТОРИЯ",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.4
+                    },
+                    {
+                      "type": "text",
+                      "id": "Bo3Ey",
+                      "name": "Desktop / Nav / Link / МАТЕРИАЛЫ",
+                      "fill": "$text-secondary",
+                      "content": "МАТЕРИАЛЫ",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.4
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZJhSi",
+                      "name": "Desktop / Nav / Link / ДЕТАЛИ",
+                      "fill": "$text-secondary",
+                      "content": "ДЕТАЛИ",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.4
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "PUv8x",
+                  "name": "Desktop / Nav / Menu",
+                  "fill": "$accent-brass",
+                  "content": "MENU  +",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.4
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "eCcwG",
+              "name": "Desktop / Hero / Rule",
+              "fill": "$line-subtle",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "ldo7N",
+              "name": "Desktop / Hero / Body",
+              "width": "fill_container",
+              "height": "fill_container",
+              "gap": 28,
+              "padding": [
+                0,
+                56,
+                40,
+                56
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CITxa",
+                  "name": "Desktop / Hero / Copy",
+                  "width": 560,
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": [
+                    0,
+                    24
+                  ],
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YIyin",
+                      "name": "Desktop / Hero / Eyebrow",
+                      "fill": "$accent-brass",
+                      "content": "АВТОРСКИЙ ЭКЗЕМПЛЯР  /  01",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 11,
+                      "fontWeight": "normal",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "f5eKpX",
+                      "name": "Desktop / Hero / Heading",
+                      "fill": "$text-primary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Вещь, которую хочется оставить",
+                      "lineHeight": 0.9,
+                      "fontFamily": "$font-display",
+                      "fontSize": 64,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Py2mN",
+                      "name": "Desktop / Hero / Body",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Опасная бритва ручной работы с рукоятью из натурального рога, клинком из ШХ15 и деталями из меди и латуни.",
+                      "lineHeight": 1.35,
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "id": "HXX6h",
+                      "type": "ref",
+                      "ref": "Mo3xH",
+                      "name": "Desktop / Hero / Primary CTA",
+                      "descendants": {
+                        "Y2pRo": {
+                          "content": "Рассмотреть экземпляр"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kQEEN",
+                      "name": "Desktop / Hero / Meta Row",
+                      "width": "fill_container",
+                      "stroke": "$line-subtle",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 24,
+                      "padding": [
+                        20,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wOkHW",
+                          "name": "Desktop / Hero / Meta / 01",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 5,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "VfGs0",
+                              "name": "Desktop / Hero / Meta / 01 / Number",
+                              "fill": "$accent-brass",
+                              "content": "01",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal",
+                              "letterSpacing": 1.4
+                            },
+                            {
+                              "type": "text",
+                              "id": "PRaEd",
+                              "name": "Desktop / Hero / Meta / 01 / Value",
+                              "fill": "$text-secondary",
+                              "content": "НАТУРАЛЬНЫЙ РОГ",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pYIuG",
+                          "name": "Desktop / Hero / Meta / 02",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 5,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "c3Fbz",
+                              "name": "Desktop / Hero / Meta / 02 / Number",
+                              "fill": "$accent-brass",
+                              "content": "02",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal",
+                              "letterSpacing": 1.4
+                            },
+                            {
+                              "type": "text",
+                              "id": "J2ydx",
+                              "name": "Desktop / Hero / Meta / 02 / Value",
+                              "fill": "$text-secondary",
+                              "content": "ШХ15",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cknxM",
+                          "name": "Desktop / Hero / Meta / 03",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 5,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "velDN",
+                              "name": "Desktop / Hero / Meta / 03 / Number",
+                              "fill": "$accent-brass",
+                              "content": "03",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal",
+                              "letterSpacing": 1.4
+                            },
+                            {
+                              "type": "text",
+                              "id": "mm4zn",
+                              "name": "Desktop / Hero / Meta / 03 / Value",
+                              "fill": "$text-secondary",
+                              "content": "МЕДЬ / ЛАТУНЬ",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ln597",
+                  "name": "Desktop / Hero / Media",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "radial",
+                    "enabled": true,
+                    "rotation": 0,
+                    "size": {
+                      "width": 1.05,
+                      "height": 1.05
+                    },
+                    "colors": [
+                      {
+                        "color": "#C58A4E18",
+                        "position": 0
+                      },
+                      {
+                        "color": "#111412",
+                        "position": 0.68
+                      },
+                      {
+                        "color": "#0A0B0A",
+                        "position": 1
+                      }
+                    ],
+                    "center": {
+                      "x": 0.55,
+                      "y": 0.48
+                    }
+                  },
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "Z2IzU",
+                      "name": "Desktop / Hero / Razor Image",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/Group 1.png",
+                        "mode": "fit"
+                      },
+                      "width": 720,
+                      "height": 500
+                    },
+                    {
+                      "type": "frame",
+                      "id": "k7JLo",
+                      "name": "Desktop / Hero / Side Note",
+                      "width": "fill_container",
+                      "padding": [
+                        0,
+                        20,
+                        0,
+                        0
+                      ],
+                      "justifyContent": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "eQWpj",
+                          "name": "Desktop / Hero / Side Note / Text",
+                          "fill": "$text-muted",
+                          "content": "ONE OF ONE  ·  HANDMADE",
+                          "textAlign": "right",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.4
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "pus6u",
+          "name": "Desktop / Intro",
+          "width": "fill_container",
+          "height": 430,
+          "fill": "$surface-1",
+          "children": [
+            {
+              "type": "frame",
+              "id": "OsckD",
+              "name": "Desktop / Intro / Copy",
+              "width": 620,
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 18,
+              "padding": [
+                48,
+                80
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "C6Qo3P",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Desktop / Intro / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "02  /  ТАКТИЛЬНОСТЬ"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "QjMD0",
+                  "name": "Desktop / Intro / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Не просто бритва.\nПредмет ритуала.",
+                  "lineHeight": 0.98,
+                  "fontFamily": "$font-display",
+                  "fontSize": 48,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "J9i8S",
+                  "name": "Desktop / Intro / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Она начинается с материала — с естественного рисунка рога, который нельзя повторить. Продолжается в руке, в весе металла и в тихом движении механики.",
+                  "lineHeight": 1.42,
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "wa4LE",
+              "name": "Desktop / Intro / Lifestyle Image",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/man-holding-razor.png",
+                "mode": "fill"
+              },
+              "width": 820,
+              "height": "fill_container"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "oJ0bE",
+          "name": "Desktop / Materials",
+          "width": "fill_container",
+          "height": 660,
+          "fill": "$surface-1",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            64,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "dvHeE",
+              "name": "Desktop / Materials / Header",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "id": "UdR3U",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Desktop / Materials / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "03  /  МАТЕРИАЛЫ"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "TwIUC",
+                  "name": "Desktop / Materials / Note",
+                  "fill": "$text-muted",
+                  "content": "МАТЕРИАЛЫ, КОТОРЫЕ НЕ НУЖНО ОБЪЯСНЯТЬ",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dsYAG",
+              "name": "Desktop / Materials / Intro",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "IwovO",
+                  "name": "Desktop / Materials / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": 620,
+                  "content": "Красота — в следах руки.",
+                  "lineHeight": 0.96,
+                  "fontFamily": "$font-display",
+                  "fontSize": 48,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "JJKzv",
+                  "name": "Desktop / Materials / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": 390,
+                  "content": "Натуральный рог, сталь, медь и латунь. Четыре материала, собранные в одной спокойной форме.",
+                  "lineHeight": 1.4,
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "t0vGz",
+              "name": "Desktop / Materials / Grid",
+              "width": "fill_container",
+              "height": 300,
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "q4JRKt",
+                  "name": "Desktop / Materials / Tile / 01",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface-2",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "qJA6K",
+                      "name": "Desktop / Materials / Tile / 01 / Image",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/pin-macro.png",
+                        "mode": "fit"
+                      },
+                      "width": "fill_container",
+                      "height": 190
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Dmwq4",
+                      "name": "Desktop / Materials / Tile / 01 / Copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 5,
+                      "padding": [
+                        0,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DzEll",
+                          "name": "Desktop / Materials / Tile / 01 / Number",
+                          "fill": "$accent-brass",
+                          "content": "01  /  РОГ",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.2
+                        },
+                        {
+                          "type": "text",
+                          "id": "Bseqb",
+                          "name": "Desktop / Materials / Tile / 01 / Description",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Естественный рисунок. Каждый экземпляр неповторим.",
+                          "lineHeight": 1.3,
+                          "fontFamily": "$font-body",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bWwld",
+                  "name": "Desktop / Materials / Tile / 02",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface-2",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "J2vcVk",
+                      "name": "Desktop / Materials / Tile / 02 / Image",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/нижние-заклепки.png",
+                        "mode": "fit"
+                      },
+                      "width": "fill_container",
+                      "height": 190
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nB1bm",
+                      "name": "Desktop / Materials / Tile / 02 / Copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 5,
+                      "padding": [
+                        0,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "mU36N",
+                          "name": "Desktop / Materials / Tile / 02 / Number",
+                          "fill": "$accent-brass",
+                          "content": "02  /  ЛАТУНЬ",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.2
+                        },
+                        {
+                          "type": "text",
+                          "id": "g6Giv",
+                          "name": "Desktop / Materials / Tile / 02 / Description",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Точность креплений и тёплый блеск деталей.",
+                          "lineHeight": 1.3,
+                          "fontFamily": "$font-body",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vumTa",
+                  "name": "Desktop / Materials / Tile / 03",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface-2",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "hsUsd",
+                      "name": "Desktop / Materials / Tile / 03 / Image",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/шарнир.png",
+                        "mode": "fit"
+                      },
+                      "width": "fill_container",
+                      "height": 190
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TmA6T",
+                      "name": "Desktop / Materials / Tile / 03 / Copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 5,
+                      "padding": [
+                        0,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Isq0z",
+                          "name": "Desktop / Materials / Tile / 03 / Number",
+                          "fill": "$accent-brass",
+                          "content": "03  /  МЕХАНИКА",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.2
+                        },
+                        {
+                          "type": "text",
+                          "id": "yzEaP",
+                          "name": "Desktop / Materials / Tile / 03 / Description",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Медь, сталь и шарнир, которые ощущаются рукой.",
+                          "lineHeight": 1.3,
+                          "fontFamily": "$font-body",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "CkPWW",
+          "name": "Desktop / Mechanics",
+          "width": "fill_container",
+          "height": 720,
+          "fill": "$bg-ink",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            72,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "U2eZRk",
+              "name": "Desktop / Mechanics / Header",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "children": [
+                {
+                  "id": "x2MOR",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Desktop / Mechanics / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "04  /  МЕХАНИКА"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "YiAwy",
+                  "name": "Desktop / Mechanics / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": 700,
+                  "content": "Закрытая форма. Открытый характер.",
+                  "lineHeight": 0.96,
+                  "fontFamily": "$font-display",
+                  "fontSize": 46,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "X1FpK",
+              "name": "Desktop / Mechanics / Gallery",
+              "width": "fill_container",
+              "height": 450,
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "kVfrI",
+                  "name": "Desktop / Mechanics / Frame / 01",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "U2ggL",
+                      "name": "Desktop / Mechanics / Frame / 01 / Image",
+                      "fill": [
+                        "$surface-2",
+                        {
+                          "type": "image",
+                          "enabled": true,
+                          "url": "images/сложенный.png",
+                          "mode": "fit"
+                        }
+                      ],
+                      "width": "fill_container",
+                      "height": 382
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n9cPW",
+                      "name": "Desktop / Mechanics / Frame / 01 / Caption",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "IGzmF",
+                          "name": "Desktop / Mechanics / Frame / 01 / Number",
+                          "fill": "$accent-brass",
+                          "content": "01",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.2
+                        },
+                        {
+                          "type": "text",
+                          "id": "gOZ6T",
+                          "name": "Desktop / Mechanics / Frame / 01 / Label",
+                          "fill": "$text-muted",
+                          "content": "СЛОЖЕНА",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.4
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YFiQL",
+                  "name": "Desktop / Mechanics / Frame / 02",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "nUSTV",
+                      "name": "Desktop / Mechanics / Frame / 02 / Image",
+                      "fill": [
+                        "$surface-2",
+                        {
+                          "type": "image",
+                          "enabled": true,
+                          "url": "images/Group 1.png",
+                          "mode": "fit"
+                        }
+                      ],
+                      "width": "fill_container",
+                      "height": 382
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rLcW4",
+                      "name": "Desktop / Mechanics / Frame / 02 / Caption",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "POVPZ",
+                          "name": "Desktop / Mechanics / Frame / 02 / Number",
+                          "fill": "$accent-brass",
+                          "content": "02",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.2
+                        },
+                        {
+                          "type": "text",
+                          "id": "nHzQV",
+                          "name": "Desktop / Mechanics / Frame / 02 / Label",
+                          "fill": "$text-muted",
+                          "content": "РАСКРЫТА",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.4
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "TIbuv",
+                  "name": "Desktop / Mechanics / Frame / 03",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "C7MpK",
+                      "name": "Desktop / Mechanics / Frame / 03 / Image",
+                      "fill": [
+                        "$surface-2",
+                        {
+                          "type": "image",
+                          "enabled": true,
+                          "url": "images/сложенный-в-руке.png",
+                          "mode": "fit"
+                        }
+                      ],
+                      "width": "fill_container",
+                      "height": 382
+                    },
+                    {
+                      "type": "frame",
+                      "id": "M6U7C8",
+                      "name": "Desktop / Mechanics / Frame / 03 / Caption",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "dtpfG",
+                          "name": "Desktop / Mechanics / Frame / 03 / Number",
+                          "fill": "$accent-brass",
+                          "content": "03",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.2
+                        },
+                        {
+                          "type": "text",
+                          "id": "b5RFh",
+                          "name": "Desktop / Mechanics / Frame / 03 / Label",
+                          "fill": "$text-muted",
+                          "content": "В РУКЕ",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.4
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "KwIwm",
+          "name": "Desktop / Specifications",
+          "width": "fill_container",
+          "height": 560,
+          "fill": "$surface-1",
+          "children": [
+            {
+              "type": "frame",
+              "id": "uvbOX",
+              "name": "Desktop / Specifications / Copy",
+              "width": 620,
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 18,
+              "padding": [
+                56,
+                80
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "K3chRk",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Desktop / Specifications / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "05  /  ХАРАКТЕРИСТИКИ"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "Z68ENH",
+                  "name": "Desktop / Specifications / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Сделана, чтобы\nдержать форму.",
+                  "lineHeight": 0.96,
+                  "fontFamily": "$font-display",
+                  "fontSize": 48,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "W0qgd",
+                  "name": "Desktop / Specifications / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Классическая складная конструкция: клинок складывается внутрь рукояти и защищён при хранении.",
+                  "lineHeight": 1.42,
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "d2zdg",
+              "name": "Desktop / Specifications / List",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 18,
+              "padding": [
+                56,
+                80,
+                56,
+                32
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "NqtPw",
+                  "type": "ref",
+                  "ref": "xN0Bf",
+                  "name": "Desktop / Specifications / Stat / ДЛИНА В СЛОЖЕННОМ ВИДЕ",
+                  "width": "fill_container",
+                  "descendants": {
+                    "eEjyy": {
+                      "content": "ДЛИНА В СЛОЖЕННОМ ВИДЕ"
+                    },
+                    "tEGrC": {
+                      "content": "18 см"
+                    }
+                  }
+                },
+                {
+                  "id": "dWKR0",
+                  "type": "ref",
+                  "ref": "xN0Bf",
+                  "name": "Desktop / Specifications / Stat / ДЛИНА РУКОЯТИ",
+                  "width": "fill_container",
+                  "descendants": {
+                    "eEjyy": {
+                      "content": "ДЛИНА РУКОЯТИ"
+                    },
+                    "tEGrC": {
+                      "content": "15,5 см"
+                    }
+                  }
+                },
+                {
+                  "id": "umtQL",
+                  "type": "ref",
+                  "ref": "xN0Bf",
+                  "name": "Desktop / Specifications / Stat / ДЛИНА КЛИНКА",
+                  "width": "fill_container",
+                  "descendants": {
+                    "eEjyy": {
+                      "content": "ДЛИНА КЛИНКА"
+                    },
+                    "tEGrC": {
+                      "content": "16,8 см"
+                    }
+                  }
+                },
+                {
+                  "id": "St3Ks",
+                  "type": "ref",
+                  "ref": "xN0Bf",
+                  "name": "Desktop / Specifications / Stat / МАТЕРИАЛ КЛИНКА",
+                  "width": "fill_container",
+                  "descendants": {
+                    "eEjyy": {
+                      "content": "МАТЕРИАЛ КЛИНКА"
+                    },
+                    "tEGrC": {
+                      "content": "ШХ15"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "yxhct",
+          "name": "Desktop / Story",
+          "width": "fill_container",
+          "height": 720,
+          "fill": "$bg-ink",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "twYES",
+              "name": "Desktop / Story / Image",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/man-holding-razor.png",
+                "mode": "fill"
+              },
+              "width": 720,
+              "height": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "Y7F9iZ",
+              "name": "Desktop / Story / Copy",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": [
+                64,
+                80
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "q8Qd5B",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Desktop / Story / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "06  /  В РУКЕ"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "ohrRJ",
+                  "name": "Desktop / Story / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Её хочется\nрассматривать.",
+                  "lineHeight": 0.94,
+                  "fontFamily": "$font-display",
+                  "fontSize": 52,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "a7ohLl",
+                  "name": "Desktop / Story / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Масштаб, фактура, блеск металла. Вещь раскрывается не сразу — и именно поэтому остаётся в памяти.",
+                  "lineHeight": 1.42,
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "GjkHQ",
+                  "name": "Desktop / Story / Rule",
+                  "fill": "$line-subtle",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "C9Dmzl",
+                  "name": "Desktop / Story / Note",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "x2OSnE",
+                      "name": "Desktop / Story / Note / Value",
+                      "fill": "$accent-brass",
+                      "content": "01",
+                      "fontFamily": "$font-display",
+                      "fontSize": 30,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FpwCB",
+                      "name": "Desktop / Story / Note / Copy",
+                      "fill": "$text-muted",
+                      "content": "ЭКЗЕМПЛЯР\nСОБРАННЫЙ ВРУЧНУЮ",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.2
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "UyAvt",
+          "name": "Desktop / Final CTA",
+          "width": "fill_container",
+          "height": 540,
+          "fill": "$surface-2",
+          "padding": [
+            72,
+            80
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "x2WlV",
+              "name": "Desktop / Final CTA / Copy",
+              "width": 720,
+              "layout": "vertical",
+              "gap": 18,
+              "children": [
+                {
+                  "id": "D86gT",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Desktop / Final CTA / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "07  /  ЭКЗЕМПЛЯР"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "KfNDD",
+                  "name": "Desktop / Final CTA / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Одна вещь.\nОдин характер.",
+                  "lineHeight": 0.92,
+                  "fontFamily": "$font-display",
+                  "fontSize": 58,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "uzL4w",
+                  "name": "Desktop / Final CTA / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": 500,
+                  "content": "Если вам близка эта эстетика, запросите подробности и актуальную стоимость экземпляра.",
+                  "lineHeight": 1.4,
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BihgR",
+              "name": "Desktop / Final CTA / Action",
+              "width": 280,
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "kqEku",
+                  "name": "Desktop / Final CTA / Price Label",
+                  "fill": "$text-muted",
+                  "content": "СТОИМОСТЬ  /  ПО ЗАПРОСУ",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.3
+                },
+                {
+                  "id": "db465",
+                  "type": "ref",
+                  "ref": "Mo3xH",
+                  "name": "Desktop / Final CTA / Button",
+                  "descendants": {
+                    "Y2pRo": {
+                      "content": "Запросить экземпляр"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "dh9QP",
+                  "name": "Desktop / Final CTA / Contact",
+                  "fill": "$text-secondary",
+                  "content": "Ответим лично и расскажем об изделии.",
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rem3c",
+          "name": "Desktop / Footer",
+          "width": "fill_container",
+          "height": 120,
+          "fill": "$bg-ink",
+          "padding": [
+            32,
+            56
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "WqOFl",
+              "name": "Desktop / Footer / Brand",
+              "fill": "$text-primary",
+              "content": "RAZOR / 01",
+              "fontFamily": "$font-mono",
+              "fontSize": 11,
+              "fontWeight": "normal",
+              "letterSpacing": 2
+            },
+            {
+              "type": "text",
+              "id": "H4ZED9",
+              "name": "Desktop / Footer / Meta",
+              "fill": "$text-muted",
+              "content": "HANDMADE OBJECT  ·  TRADITIONAL SHAVING",
+              "fontFamily": "$font-mono",
+              "fontSize": 10,
+              "fontWeight": "normal",
+              "letterSpacing": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "sygG1",
+      "x": 3200,
+      "y": 0,
+      "name": "02 / RAZOR LANDING / TABLET / 1024",
+      "width": 1024,
+      "height": 4300,
+      "fill": "$bg-ink",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "BMuiI",
+          "name": "Tablet / Hero",
+          "width": "fill_container",
+          "height": 720,
+          "fill": "$bg-ink",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "H9X92d",
+              "name": "Tablet / Hero / Nav",
+              "width": "fill_container",
+              "height": 80,
+              "padding": [
+                24,
+                40,
+                8,
+                40
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Ij2AN",
+                  "name": "Tablet / Nav / Brand",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "M7YNn",
+                      "name": "Tablet / Nav / Mark",
+                      "fill": "$accent-brass",
+                      "content": "RZ",
+                      "fontFamily": "$font-display",
+                      "fontSize": 21,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "L67P6",
+                      "name": "Tablet / Nav / Name",
+                      "fill": "$text-primary",
+                      "content": "RAZOR / 01",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fngYk",
+                  "name": "Tablet / Nav / Links",
+                  "gap": 22,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bxkqj",
+                      "name": "Tablet / Nav / ИСТОРИЯ",
+                      "fill": "$text-secondary",
+                      "content": "ИСТОРИЯ",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "Masrk",
+                      "name": "Tablet / Nav / ДЕТАЛИ",
+                      "fill": "$text-secondary",
+                      "content": "ДЕТАЛИ",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.2
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "LzU3H",
+                  "name": "Tablet / Nav / Menu",
+                  "fill": "$accent-brass",
+                  "content": "MENU  +",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 9,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.3
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "WXdiW",
+              "name": "Tablet / Hero / Rule",
+              "fill": "$line-subtle",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "uh4i2",
+              "name": "Tablet / Hero / Body",
+              "width": "fill_container",
+              "height": "fill_container",
+              "gap": 18,
+              "padding": [
+                0,
+                40,
+                28,
+                40
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nthiX",
+                  "name": "Tablet / Hero / Copy",
+                  "width": 410,
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xCWCg",
+                      "name": "Tablet / Hero / Eyebrow",
+                      "fill": "$accent-brass",
+                      "content": "АВТОРСКИЙ ЭКЗЕМПЛЯР  /  01",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "LTPCI",
+                      "name": "Tablet / Hero / Heading",
+                      "fill": "$text-primary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Вещь, которую хочется оставить",
+                      "lineHeight": 0.92,
+                      "fontFamily": "$font-display",
+                      "fontSize": 56,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QztzW",
+                      "name": "Tablet / Hero / Body",
+                      "fill": "$text-secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Опасная бритва ручной работы из натурального рога, ШХ15, меди и латуни.",
+                      "lineHeight": 1.35,
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "id": "Kx8Zc",
+                      "type": "ref",
+                      "ref": "Mo3xH",
+                      "name": "Tablet / Hero / CTA",
+                      "descendants": {
+                        "Y2pRo": {
+                          "content": "Рассмотреть экземпляр"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "J7sfC",
+                      "name": "Tablet / Hero / Meta",
+                      "width": "fill_container",
+                      "stroke": "$line-subtle",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "gap": 16,
+                      "padding": [
+                        16,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NUuPU",
+                          "name": "Tablet / Hero / Meta / 01",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "aV7Ht",
+                              "name": "Tablet / Hero / Meta / 01 / Number",
+                              "fill": "$accent-brass",
+                              "content": "01",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 1.2
+                            },
+                            {
+                              "type": "text",
+                              "id": "nb98e",
+                              "name": "Tablet / Hero / Meta / 01 / Value",
+                              "fill": "$text-secondary",
+                              "content": "НАТУРАЛЬНЫЙ РОГ",
+                              "fontFamily": "$font-body",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uBmjg",
+                          "name": "Tablet / Hero / Meta / 02",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "XYGLE",
+                              "name": "Tablet / Hero / Meta / 02 / Number",
+                              "fill": "$accent-brass",
+                              "content": "02",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 1.2
+                            },
+                            {
+                              "type": "text",
+                              "id": "UHilL",
+                              "name": "Tablet / Hero / Meta / 02 / Value",
+                              "fill": "$text-secondary",
+                              "content": "ШХ15",
+                              "fontFamily": "$font-body",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rs2lP",
+                          "name": "Tablet / Hero / Meta / 03",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "pt9w7",
+                              "name": "Tablet / Hero / Meta / 03 / Number",
+                              "fill": "$accent-brass",
+                              "content": "03",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 1.2
+                            },
+                            {
+                              "type": "text",
+                              "id": "SBApZ",
+                              "name": "Tablet / Hero / Meta / 03 / Value",
+                              "fill": "$text-secondary",
+                              "content": "МЕДЬ / ЛАТУНЬ",
+                              "fontFamily": "$font-body",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DHQAI",
+                  "name": "Tablet / Hero / Media",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "radial",
+                    "enabled": true,
+                    "rotation": 0,
+                    "size": {
+                      "width": 1.1,
+                      "height": 1.1
+                    },
+                    "colors": [
+                      {
+                        "color": "#C58A4E18",
+                        "position": 0
+                      },
+                      {
+                        "color": "#111412",
+                        "position": 0.72
+                      },
+                      {
+                        "color": "#0A0B0A",
+                        "position": 1
+                      }
+                    ],
+                    "center": {
+                      "x": 0.55,
+                      "y": 0.48
+                    }
+                  },
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "c2axXP",
+                      "name": "Tablet / Hero / Razor Image",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/Group 1.png",
+                        "mode": "fit"
+                      },
+                      "width": 480,
+                      "height": 350
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "RTkPN",
+          "name": "Tablet / Intro",
+          "width": "fill_container",
+          "height": 400,
+          "fill": "$surface-1",
+          "children": [
+            {
+              "type": "frame",
+              "id": "sGn3Z",
+              "name": "Tablet / Intro / Copy",
+              "width": 480,
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 40,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "NsZOk",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Tablet / Intro / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "02  /  ТАКТИЛЬНОСТЬ"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "eAfRk",
+                  "name": "Tablet / Intro / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Не просто бритва.\nПредмет ритуала.",
+                  "lineHeight": 0.98,
+                  "fontFamily": "$font-display",
+                  "fontSize": 42,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "WHe1M",
+                  "name": "Tablet / Intro / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Она начинается с материала — с естественного рисунка рога и тихого движения механики.",
+                  "lineHeight": 1.38,
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "zZdi3",
+              "name": "Tablet / Intro / Image",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/man-holding-razor.png",
+                "mode": "fill"
+              },
+              "width": "fill_container",
+              "height": "fill_container"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Y5XrE",
+          "name": "Tablet / Materials",
+          "width": "fill_container",
+          "height": 600,
+          "fill": "$surface-1",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            52,
+            40
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "rMZlv",
+              "name": "Tablet / Materials / Header",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "id": "Y0zQg",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Tablet / Materials / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "03  /  МАТЕРИАЛЫ"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "M3Cp34",
+                  "name": "Tablet / Materials / Note",
+                  "fill": "$text-muted",
+                  "content": "МАТЕРИАЛЫ, КОТОРЫЕ НЕ НУЖНО ОБЪЯСНЯТЬ",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 9,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "trk3f",
+              "name": "Tablet / Materials / Intro",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "SPdY1",
+                  "name": "Tablet / Materials / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": 500,
+                  "content": "Красота — в следах руки.",
+                  "lineHeight": 0.96,
+                  "fontFamily": "$font-display",
+                  "fontSize": 40,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "uyBiC",
+                  "name": "Tablet / Materials / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": 300,
+                  "content": "Рог, сталь, медь и латунь — четыре материала в одной форме.",
+                  "lineHeight": 1.35,
+                  "fontFamily": "$font-body",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "AfDo0",
+              "name": "Tablet / Materials / Grid",
+              "width": "fill_container",
+              "height": 260,
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "V82fQ6",
+                  "name": "Tablet / Materials / Tile / 01",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface-2",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    0,
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "C8OcR",
+                      "name": "Tablet / Materials / Tile / 01 / Image",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/pin-macro.png",
+                        "mode": "fit"
+                      },
+                      "width": "fill_container",
+                      "height": 160
+                    },
+                    {
+                      "type": "frame",
+                      "id": "C1AIE7",
+                      "name": "Tablet / Materials / Tile / 01 / Copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        0,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "GfLvP",
+                          "name": "Tablet / Materials / Tile / 01 / Label",
+                          "fill": "$accent-brass",
+                          "content": "01  /  РОГ",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.1
+                        },
+                        {
+                          "type": "text",
+                          "id": "V7KaTA",
+                          "name": "Tablet / Materials / Tile / 01 / Text",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Естественный рисунок.",
+                          "fontFamily": "$font-body",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iEYZJ",
+                  "name": "Tablet / Materials / Tile / 02",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface-2",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    0,
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "W7tBn4",
+                      "name": "Tablet / Materials / Tile / 02 / Image",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/нижние-заклепки.png",
+                        "mode": "fit"
+                      },
+                      "width": "fill_container",
+                      "height": 160
+                    },
+                    {
+                      "type": "frame",
+                      "id": "toNCn",
+                      "name": "Tablet / Materials / Tile / 02 / Copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        0,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "C7yD6E",
+                          "name": "Tablet / Materials / Tile / 02 / Label",
+                          "fill": "$accent-brass",
+                          "content": "02  /  ЛАТУНЬ",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.1
+                        },
+                        {
+                          "type": "text",
+                          "id": "YZQhs",
+                          "name": "Tablet / Materials / Tile / 02 / Text",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Точность креплений.",
+                          "fontFamily": "$font-body",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jetr9",
+                  "name": "Tablet / Materials / Tile / 03",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface-2",
+                  "cornerRadius": 4,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    0,
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "J4H6qR",
+                      "name": "Tablet / Materials / Tile / 03 / Image",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/шарнир.png",
+                        "mode": "fit"
+                      },
+                      "width": "fill_container",
+                      "height": 160
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kCH2a",
+                      "name": "Tablet / Materials / Tile / 03 / Copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        0,
+                        10
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MxAfz",
+                          "name": "Tablet / Materials / Tile / 03 / Label",
+                          "fill": "$accent-brass",
+                          "content": "03  /  МЕХАНИКА",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.1
+                        },
+                        {
+                          "type": "text",
+                          "id": "F8MZqk",
+                          "name": "Tablet / Materials / Tile / 03 / Text",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Металл, который ощущается.",
+                          "fontFamily": "$font-body",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "iq2KJ",
+          "name": "Tablet / Mechanics",
+          "width": "fill_container",
+          "height": 630,
+          "fill": "$bg-ink",
+          "layout": "vertical",
+          "gap": 18,
+          "padding": [
+            56,
+            40
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "EkmdN",
+              "name": "Tablet / Mechanics / Header",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "id": "l3UIA",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Tablet / Mechanics / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "04  /  МЕХАНИКА"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "DjzNZ",
+                  "name": "Tablet / Mechanics / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": 620,
+                  "content": "Закрытая форма. Открытый характер.",
+                  "lineHeight": 0.96,
+                  "fontFamily": "$font-display",
+                  "fontSize": 40,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Knkiz",
+              "name": "Tablet / Mechanics / Gallery",
+              "width": "fill_container",
+              "height": 390,
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "L2lasi",
+                  "name": "Tablet / Mechanics / Frame / 01",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "AUPy7",
+                      "name": "Tablet / Mechanics / Frame / 01 / Image",
+                      "fill": [
+                        "$surface-2",
+                        {
+                          "type": "image",
+                          "enabled": true,
+                          "url": "images/сложенный.png",
+                          "mode": "fit"
+                        }
+                      ],
+                      "width": "fill_container",
+                      "height": 330
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jos62",
+                      "name": "Tablet / Mechanics / Frame / 01 / Caption",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RvJn3",
+                          "name": "Tablet / Mechanics / Frame / 01 / Number",
+                          "fill": "$accent-brass",
+                          "content": "01",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Txzis",
+                          "name": "Tablet / Mechanics / Frame / 01 / Label",
+                          "fill": "$text-muted",
+                          "content": "СЛОЖЕНА",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UG5Tp",
+                  "name": "Tablet / Mechanics / Frame / 02",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "ESbqZ",
+                      "name": "Tablet / Mechanics / Frame / 02 / Image",
+                      "fill": [
+                        "$surface-2",
+                        {
+                          "type": "image",
+                          "enabled": true,
+                          "url": "images/Group 1.png",
+                          "mode": "fit"
+                        }
+                      ],
+                      "width": "fill_container",
+                      "height": 330
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SDa30",
+                      "name": "Tablet / Mechanics / Frame / 02 / Caption",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qhH5p",
+                          "name": "Tablet / Mechanics / Frame / 02 / Number",
+                          "fill": "$accent-brass",
+                          "content": "02",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "T1EJiK",
+                          "name": "Tablet / Mechanics / Frame / 02 / Label",
+                          "fill": "$text-muted",
+                          "content": "РАСКРЫТА",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "tcCTd",
+                  "name": "Tablet / Mechanics / Frame / 03",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "TtAPQ",
+                      "name": "Tablet / Mechanics / Frame / 03 / Image",
+                      "fill": [
+                        "$surface-2",
+                        {
+                          "type": "image",
+                          "enabled": true,
+                          "url": "images/сложенный-в-руке.png",
+                          "mode": "fit"
+                        }
+                      ],
+                      "width": "fill_container",
+                      "height": 330
+                    },
+                    {
+                      "type": "frame",
+                      "id": "U6CVL",
+                      "name": "Tablet / Mechanics / Frame / 03 / Caption",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yirBs",
+                          "name": "Tablet / Mechanics / Frame / 03 / Number",
+                          "fill": "$accent-brass",
+                          "content": "03",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KzTuw",
+                          "name": "Tablet / Mechanics / Frame / 03 / Label",
+                          "fill": "$text-muted",
+                          "content": "В РУКЕ",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.2
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "q3ysjj",
+          "name": "Tablet / Specifications",
+          "width": "fill_container",
+          "height": 520,
+          "fill": "$surface-1",
+          "children": [
+            {
+              "type": "frame",
+              "id": "GATDe",
+              "name": "Tablet / Specifications / Copy",
+              "width": 440,
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                48,
+                40
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "t7SXaA",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Tablet / Specifications / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "05  /  ХАРАКТЕРИСТИКИ"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "hCH6o",
+                  "name": "Tablet / Specifications / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Сделана, чтобы\nдержать форму.",
+                  "lineHeight": 0.95,
+                  "fontFamily": "$font-display",
+                  "fontSize": 42,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "R0x1eN",
+                  "name": "Tablet / Specifications / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Классическая складная конструкция защищает клинок при хранении.",
+                  "lineHeight": 1.4,
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "X8T2dl",
+              "name": "Tablet / Specifications / List",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "padding": [
+                48,
+                40,
+                48,
+                24
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "Rp8AL",
+                  "type": "ref",
+                  "ref": "xN0Bf",
+                  "name": "Tablet / Specifications / Stat / ДЛИНА В СЛОЖЕННОМ ВИДЕ",
+                  "width": "fill_container",
+                  "descendants": {
+                    "eEjyy": {
+                      "content": "ДЛИНА В СЛОЖЕННОМ ВИДЕ"
+                    },
+                    "tEGrC": {
+                      "content": "18 см"
+                    }
+                  }
+                },
+                {
+                  "id": "H5UGHs",
+                  "type": "ref",
+                  "ref": "xN0Bf",
+                  "name": "Tablet / Specifications / Stat / ДЛИНА РУКОЯТИ",
+                  "width": "fill_container",
+                  "descendants": {
+                    "eEjyy": {
+                      "content": "ДЛИНА РУКОЯТИ"
+                    },
+                    "tEGrC": {
+                      "content": "15,5 см"
+                    }
+                  }
+                },
+                {
+                  "id": "R3icA",
+                  "type": "ref",
+                  "ref": "xN0Bf",
+                  "name": "Tablet / Specifications / Stat / ДЛИНА КЛИНКА",
+                  "width": "fill_container",
+                  "descendants": {
+                    "eEjyy": {
+                      "content": "ДЛИНА КЛИНКА"
+                    },
+                    "tEGrC": {
+                      "content": "16,8 см"
+                    }
+                  }
+                },
+                {
+                  "id": "KWcvU",
+                  "type": "ref",
+                  "ref": "xN0Bf",
+                  "name": "Tablet / Specifications / Stat / МАТЕРИАЛ КЛИНКА",
+                  "width": "fill_container",
+                  "descendants": {
+                    "eEjyy": {
+                      "content": "МАТЕРИАЛ КЛИНКА"
+                    },
+                    "tEGrC": {
+                      "content": "ШХ15"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "u5Po4",
+          "name": "Tablet / Story",
+          "width": "fill_container",
+          "height": 600,
+          "fill": "$bg-ink",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "m6yq05",
+              "name": "Tablet / Story / Image",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/man-holding-razor.png",
+                "mode": "fill"
+              },
+              "width": 500,
+              "height": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "h3LqMS",
+              "name": "Tablet / Story / Copy",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": [
+                48,
+                40
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "yklh1",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Tablet / Story / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "06  /  В РУКЕ"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "rEoyb",
+                  "name": "Tablet / Story / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Её хочется\nрассматривать.",
+                  "lineHeight": 0.94,
+                  "fontFamily": "$font-display",
+                  "fontSize": 44,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "qzZ0f",
+                  "name": "Tablet / Story / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Масштаб, фактура, блеск металла — вещь раскрывается не сразу.",
+                  "lineHeight": 1.4,
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "WCt01",
+                  "name": "Tablet / Story / Rule",
+                  "fill": "$line-subtle",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "I502A",
+                  "name": "Tablet / Story / Note",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "N3bJt0",
+                      "name": "Tablet / Story / Note / Value",
+                      "fill": "$accent-brass",
+                      "content": "01",
+                      "fontFamily": "$font-display",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "dChYk",
+                      "name": "Tablet / Story / Note / Copy",
+                      "fill": "$text-muted",
+                      "content": "ЭКЗЕМПЛЯР  /  ВРУЧНУЮ",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "DuvyA",
+          "name": "Tablet / Final CTA",
+          "width": "fill_container",
+          "height": 440,
+          "fill": "$surface-2",
+          "padding": [
+            56,
+            40
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "fFNTO",
+              "name": "Tablet / Final CTA / Copy",
+              "width": 540,
+              "layout": "vertical",
+              "gap": 15,
+              "children": [
+                {
+                  "id": "lpLs3",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Tablet / Final CTA / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "07  /  ЭКЗЕМПЛЯР"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "uYGf7",
+                  "name": "Tablet / Final CTA / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Одна вещь.\nОдин характер.",
+                  "lineHeight": 0.92,
+                  "fontFamily": "$font-display",
+                  "fontSize": 48,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "ju5aj",
+                  "name": "Tablet / Final CTA / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Запросите подробности и актуальную стоимость экземпляра.",
+                  "lineHeight": 1.4,
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "lgHn2",
+              "name": "Tablet / Final CTA / Action",
+              "width": 240,
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "BEimD",
+                  "name": "Tablet / Final CTA / Price",
+                  "fill": "$text-muted",
+                  "content": "СТОИМОСТЬ  /  ПО ЗАПРОСУ",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 9,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.2
+                },
+                {
+                  "id": "NPdh6",
+                  "type": "ref",
+                  "ref": "Mo3xH",
+                  "name": "Tablet / Final CTA / Button",
+                  "descendants": {
+                    "Y2pRo": {
+                      "content": "Запросить экземпляр"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "teRC9",
+                  "name": "Tablet / Final CTA / Contact",
+                  "fill": "$text-secondary",
+                  "content": "Ответим лично.",
+                  "fontFamily": "$font-body",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "F2Wjlp",
+          "name": "Tablet / Footer",
+          "width": "fill_container",
+          "height": 100,
+          "fill": "$bg-ink",
+          "padding": [
+            28,
+            40
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "gs2M5",
+              "name": "Tablet / Footer / Brand",
+              "fill": "$text-primary",
+              "content": "RAZOR / 01",
+              "fontFamily": "$font-mono",
+              "fontSize": 10,
+              "fontWeight": "normal",
+              "letterSpacing": 1.8
+            },
+            {
+              "type": "text",
+              "id": "PH7sa",
+              "name": "Tablet / Footer / Meta",
+              "fill": "$text-muted",
+              "content": "HANDMADE OBJECT  ·  TRADITIONAL SHAVING",
+              "fontFamily": "$font-mono",
+              "fontSize": 9,
+              "fontWeight": "normal",
+              "letterSpacing": 1.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "GsYKQ",
+      "x": 3200,
+      "y": 4500,
+      "name": "03 / RAZOR LANDING / MOBILE / 390",
+      "width": 390,
+      "height": 5700,
+      "fill": "$bg-ink",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "qBoSb",
+          "name": "Mobile / Hero",
+          "width": "fill_container",
+          "height": 800,
+          "fill": "$bg-ink",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "uMskw",
+              "name": "Mobile / Hero / Nav",
+              "width": "fill_container",
+              "height": 70,
+              "padding": [
+                20,
+                24,
+                8,
+                24
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "J3wkK",
+                  "name": "Mobile / Nav / Brand",
+                  "gap": 9,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xFj00",
+                      "name": "Mobile / Nav / Mark",
+                      "fill": "$accent-brass",
+                      "content": "RZ",
+                      "fontFamily": "$font-display",
+                      "fontSize": 20,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pIKFG",
+                      "name": "Mobile / Nav / Name",
+                      "fill": "$text-primary",
+                      "content": "RAZOR / 01",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.7
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "rPpg6",
+                  "name": "Mobile / Nav / Menu",
+                  "fill": "$accent-brass",
+                  "content": "MENU  +",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 9,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.3
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "v34Zbo",
+              "name": "Mobile / Hero / Rule",
+              "fill": "$line-subtle",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "W2Rzhb",
+              "name": "Mobile / Hero / Copy",
+              "width": "fill_container",
+              "height": 410,
+              "layout": "vertical",
+              "gap": 14,
+              "padding": [
+                32,
+                24,
+                0,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "n4Q1HE",
+                  "name": "Mobile / Hero / Eyebrow",
+                  "fill": "$accent-brass",
+                  "content": "АВТОРСКИЙ ЭКЗЕМПЛЯР  /  01",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.8
+                },
+                {
+                  "type": "text",
+                  "id": "Mt5lQ",
+                  "name": "Mobile / Hero / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Вещь, которая остаётся.",
+                  "lineHeight": 0.92,
+                  "fontFamily": "$font-display",
+                  "fontSize": 46,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "AiHRV",
+                  "name": "Mobile / Hero / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Опасная бритва ручной работы из натурального рога, ШХ15, меди и латуни.",
+                  "lineHeight": 1.35,
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "id": "T0FDu",
+                  "type": "ref",
+                  "ref": "Mo3xH",
+                  "name": "Mobile / Hero / CTA",
+                  "width": "fill_container",
+                  "descendants": {
+                    "Y2pRo": {
+                      "content": "Рассмотреть экземпляр"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "nEdLk",
+                  "name": "Mobile / Hero / Meta",
+                  "width": "fill_container",
+                  "stroke": "$line-subtle",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "gap": 12,
+                  "padding": [
+                    14,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wmDN2",
+                      "name": "Mobile / Hero / Meta / 01",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ALfHS",
+                          "name": "Mobile / Hero / Meta / 01 / Number",
+                          "fill": "$accent-brass",
+                          "content": "01",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.1
+                        },
+                        {
+                          "type": "text",
+                          "id": "kp2Wf",
+                          "name": "Mobile / Hero / Meta / 01 / Value",
+                          "fill": "$text-secondary",
+                          "content": "НАТУРАЛЬНЫЙ РОГ",
+                          "fontFamily": "$font-body",
+                          "fontSize": 9,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f5sFH",
+                      "name": "Mobile / Hero / Meta / 02",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "tCuok",
+                          "name": "Mobile / Hero / Meta / 02 / Number",
+                          "fill": "$accent-brass",
+                          "content": "02",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.1
+                        },
+                        {
+                          "type": "text",
+                          "id": "CPD61",
+                          "name": "Mobile / Hero / Meta / 02 / Value",
+                          "fill": "$text-secondary",
+                          "content": "ШХ15",
+                          "fontFamily": "$font-body",
+                          "fontSize": 9,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uwABd",
+                      "name": "Mobile / Hero / Meta / 03",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ct7DQ",
+                          "name": "Mobile / Hero / Meta / 03 / Number",
+                          "fill": "$accent-brass",
+                          "content": "03",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.1
+                        },
+                        {
+                          "type": "text",
+                          "id": "cdZx3",
+                          "name": "Mobile / Hero / Meta / 03 / Value",
+                          "fill": "$text-secondary",
+                          "content": "МЕДЬ / ЛАТУНЬ",
+                          "fontFamily": "$font-body",
+                          "fontSize": 9,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "aYQZp",
+              "name": "Mobile / Hero / Media",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "width": 1.2,
+                  "height": 1.2
+                },
+                "colors": [
+                  {
+                    "color": "#C58A4E18",
+                    "position": 0
+                  },
+                  {
+                    "color": "#111412",
+                    "position": 0.72
+                  },
+                  {
+                    "color": "#0A0B0A",
+                    "position": 1
+                  }
+                ]
+              },
+              "layout": "vertical",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "Ysn4X",
+                  "name": "Mobile / Hero / Razor Image",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "images/Group 1.png",
+                    "mode": "fit"
+                  },
+                  "width": 340,
+                  "height": 230
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "j4yG8Q",
+          "name": "Mobile / Intro",
+          "width": "fill_container",
+          "height": 600,
+          "fill": "$surface-1",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "nGwDT",
+              "name": "Mobile / Intro / Copy",
+              "width": "fill_container",
+              "height": 320,
+              "layout": "vertical",
+              "gap": 15,
+              "padding": [
+                32,
+                24
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "o8pWL",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Mobile / Intro / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "02  /  ТАКТИЛЬНОСТЬ"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "p5QlB",
+                  "name": "Mobile / Intro / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Не просто бритва.\nПредмет ритуала.",
+                  "lineHeight": 0.96,
+                  "fontFamily": "$font-display",
+                  "fontSize": 42,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "zgP3O",
+                  "name": "Mobile / Intro / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Она начинается с материала — с естественного рисунка рога и тихого движения механики.",
+                  "lineHeight": 1.38,
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "fxDRV",
+              "name": "Mobile / Intro / Image",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/man-holding-razor.png",
+                "mode": "fill"
+              },
+              "width": "fill_container",
+              "height": "fill_container"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "JL046",
+          "name": "Mobile / Materials",
+          "width": "fill_container",
+          "height": 1060,
+          "fill": "$surface-1",
+          "layout": "vertical",
+          "gap": 18,
+          "padding": [
+            52,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "i2uwkf",
+              "name": "Mobile / Materials / Header",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "id": "Nuo7m",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Mobile / Materials / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "03  /  МАТЕРИАЛЫ"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "XeOT0",
+                  "name": "Mobile / Materials / Note",
+                  "fill": "$text-muted",
+                  "content": "МАТЕРИАЛЫ",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 8,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "LwNhT",
+              "name": "Mobile / Materials / Intro",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 10,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Yi9ZO",
+                  "name": "Mobile / Materials / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Красота — в следах руки.",
+                  "lineHeight": 0.95,
+                  "fontFamily": "$font-display",
+                  "fontSize": 40,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "Ml6Mz",
+                  "name": "Mobile / Materials / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Рог, сталь, медь и латунь — четыре материала в одной форме.",
+                  "lineHeight": 1.35,
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RW63u",
+              "name": "Mobile / Materials / Grid",
+              "width": "fill_container",
+              "height": 720,
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "xiVlv",
+                  "name": "Mobile / Materials / Tile / 01",
+                  "width": "fill_container",
+                  "height": 220,
+                  "fill": "$surface-2",
+                  "cornerRadius": 4,
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "xuCh0",
+                      "name": "Mobile / Materials / Tile / 01 / Image",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/pin-macro.png",
+                        "mode": "fit"
+                      },
+                      "width": 150,
+                      "height": "fill_container"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "u2blF",
+                      "name": "Mobile / Materials / Tile / 01 / Copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        16,
+                        14
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "v2a0P3",
+                          "name": "Mobile / Materials / Tile / 01 / Label",
+                          "fill": "$accent-brass",
+                          "content": "01  /  РОГ",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.1
+                        },
+                        {
+                          "type": "text",
+                          "id": "cmWpv",
+                          "name": "Mobile / Materials / Tile / 01 / Text",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Естественный рисунок.",
+                          "lineHeight": 1.3,
+                          "fontFamily": "$font-body",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rgYTW",
+                  "name": "Mobile / Materials / Tile / 02",
+                  "width": "fill_container",
+                  "height": 220,
+                  "fill": "$surface-2",
+                  "cornerRadius": 4,
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "bYCgr",
+                      "name": "Mobile / Materials / Tile / 02 / Image",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/нижние-заклепки.png",
+                        "mode": "fit"
+                      },
+                      "width": 150,
+                      "height": "fill_container"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "y3v4Vz",
+                      "name": "Mobile / Materials / Tile / 02 / Copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        16,
+                        14
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "U267B",
+                          "name": "Mobile / Materials / Tile / 02 / Label",
+                          "fill": "$accent-brass",
+                          "content": "02  /  ЛАТУНЬ",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.1
+                        },
+                        {
+                          "type": "text",
+                          "id": "eue9P",
+                          "name": "Mobile / Materials / Tile / 02 / Text",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Точность креплений.",
+                          "lineHeight": 1.3,
+                          "fontFamily": "$font-body",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LqNi7",
+                  "name": "Mobile / Materials / Tile / 03",
+                  "width": "fill_container",
+                  "height": 220,
+                  "fill": "$surface-2",
+                  "cornerRadius": 4,
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "yQRcp",
+                      "name": "Mobile / Materials / Tile / 03 / Image",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/шарнир.png",
+                        "mode": "fit"
+                      },
+                      "width": 150,
+                      "height": "fill_container"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lxhhM",
+                      "name": "Mobile / Materials / Tile / 03 / Copy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        16,
+                        14
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "lLsmX",
+                          "name": "Mobile / Materials / Tile / 03 / Label",
+                          "fill": "$accent-brass",
+                          "content": "03  /  МЕХАНИКА",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1.1
+                        },
+                        {
+                          "type": "text",
+                          "id": "SWwSc",
+                          "name": "Mobile / Materials / Tile / 03 / Text",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Металл, который ощущается.",
+                          "lineHeight": 1.3,
+                          "fontFamily": "$font-body",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "A0l1hu",
+          "name": "Mobile / Mechanics",
+          "width": "fill_container",
+          "height": 1080,
+          "fill": "$bg-ink",
+          "layout": "vertical",
+          "gap": 18,
+          "padding": [
+            56,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "fJmLx",
+              "name": "Mobile / Mechanics / Header",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "children": [
+                {
+                  "id": "K6oGn",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Mobile / Mechanics / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "04  /  МЕХАНИКА"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "yM7QZ",
+                  "name": "Mobile / Mechanics / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Закрытая форма.\nОткрытый характер.",
+                  "lineHeight": 0.95,
+                  "fontFamily": "$font-display",
+                  "fontSize": 40,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PR4OJ",
+              "name": "Mobile / Mechanics / Gallery",
+              "width": "fill_container",
+              "height": 850,
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "lVWiX",
+                  "name": "Mobile / Mechanics / Frame / 01",
+                  "width": "fill_container",
+                  "height": 260,
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "H6eyD",
+                      "name": "Mobile / Mechanics / Frame / 01 / Image",
+                      "fill": [
+                        "$surface-2",
+                        {
+                          "type": "image",
+                          "enabled": true,
+                          "url": "images/сложенный.png",
+                          "mode": "fit"
+                        }
+                      ],
+                      "width": "fill_container",
+                      "height": "fill_container"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xK18i",
+                      "name": "Mobile / Mechanics / Frame / 01 / Caption",
+                      "width": 64,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "g61q9k",
+                          "name": "Mobile / Mechanics / Frame / 01 / Number",
+                          "fill": "$accent-brass",
+                          "content": "01",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dPv23",
+                          "name": "Mobile / Mechanics / Frame / 01 / Label",
+                          "fill": "$text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "СЛОЖЕНА",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NhdLx",
+                  "name": "Mobile / Mechanics / Frame / 02",
+                  "width": "fill_container",
+                  "height": 260,
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "cPgoC",
+                      "name": "Mobile / Mechanics / Frame / 02 / Image",
+                      "fill": [
+                        "$surface-2",
+                        {
+                          "type": "image",
+                          "enabled": true,
+                          "url": "images/Group 1.png",
+                          "mode": "fit"
+                        }
+                      ],
+                      "width": "fill_container",
+                      "height": "fill_container"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SVrqw",
+                      "name": "Mobile / Mechanics / Frame / 02 / Caption",
+                      "width": 64,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PYPWF",
+                          "name": "Mobile / Mechanics / Frame / 02 / Number",
+                          "fill": "$accent-brass",
+                          "content": "02",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "e1JYN",
+                          "name": "Mobile / Mechanics / Frame / 02 / Label",
+                          "fill": "$text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "РАСКРЫТА",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "v3okP3",
+                  "name": "Mobile / Mechanics / Frame / 03",
+                  "width": "fill_container",
+                  "height": 260,
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 4,
+                      "id": "i6Yii",
+                      "name": "Mobile / Mechanics / Frame / 03 / Image",
+                      "fill": [
+                        "$surface-2",
+                        {
+                          "type": "image",
+                          "enabled": true,
+                          "url": "images/сложенный-в-руке.png",
+                          "mode": "fit"
+                        }
+                      ],
+                      "width": "fill_container",
+                      "height": "fill_container"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iW9XW",
+                      "name": "Mobile / Mechanics / Frame / 03 / Caption",
+                      "width": 64,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DL85E",
+                          "name": "Mobile / Mechanics / Frame / 03 / Number",
+                          "fill": "$accent-brass",
+                          "content": "03",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "jgAfd",
+                          "name": "Mobile / Mechanics / Frame / 03 / Label",
+                          "fill": "$text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "В РУКЕ",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 8,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Xl3Mg",
+          "name": "Mobile / Specifications",
+          "width": "fill_container",
+          "height": 720,
+          "fill": "$surface-1",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "llyg8",
+              "name": "Mobile / Specifications / Copy",
+              "width": "fill_container",
+              "height": 290,
+              "layout": "vertical",
+              "gap": 15,
+              "padding": [
+                36,
+                24
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "F0Ot6k",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Mobile / Specifications / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "05  /  ХАРАКТЕРИСТИКИ"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "b42JV",
+                  "name": "Mobile / Specifications / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Сделана, чтобы держать форму.",
+                  "lineHeight": 0.95,
+                  "fontFamily": "$font-display",
+                  "fontSize": 42,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "H9zOOP",
+                  "name": "Mobile / Specifications / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Классическая складная конструкция защищает клинок при хранении.",
+                  "lineHeight": 1.38,
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PiQWd",
+              "name": "Mobile / Specifications / List",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": [
+                24,
+                24,
+                40,
+                24
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "YJxPA",
+                  "type": "ref",
+                  "ref": "xN0Bf",
+                  "name": "Mobile / Specifications / Stat / ДЛИНА В СЛОЖЕННОМ ВИДЕ",
+                  "width": "fill_container",
+                  "descendants": {
+                    "eEjyy": {
+                      "content": "ДЛИНА В СЛОЖЕННОМ ВИДЕ"
+                    },
+                    "tEGrC": {
+                      "content": "18 см"
+                    }
+                  }
+                },
+                {
+                  "id": "kGv0x",
+                  "type": "ref",
+                  "ref": "xN0Bf",
+                  "name": "Mobile / Specifications / Stat / ДЛИНА РУКОЯТИ",
+                  "width": "fill_container",
+                  "descendants": {
+                    "eEjyy": {
+                      "content": "ДЛИНА РУКОЯТИ"
+                    },
+                    "tEGrC": {
+                      "content": "15,5 см"
+                    }
+                  }
+                },
+                {
+                  "id": "xWyc7",
+                  "type": "ref",
+                  "ref": "xN0Bf",
+                  "name": "Mobile / Specifications / Stat / ДЛИНА КЛИНКА",
+                  "width": "fill_container",
+                  "descendants": {
+                    "eEjyy": {
+                      "content": "ДЛИНА КЛИНКА"
+                    },
+                    "tEGrC": {
+                      "content": "16,8 см"
+                    }
+                  }
+                },
+                {
+                  "id": "U24bb7",
+                  "type": "ref",
+                  "ref": "xN0Bf",
+                  "name": "Mobile / Specifications / Stat / МАТЕРИАЛ КЛИНКА",
+                  "width": "fill_container",
+                  "descendants": {
+                    "eEjyy": {
+                      "content": "МАТЕРИАЛ КЛИНКА"
+                    },
+                    "tEGrC": {
+                      "content": "ШХ15"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cHfda",
+          "name": "Mobile / Story",
+          "width": "fill_container",
+          "height": 700,
+          "fill": "$bg-ink",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "cuSfN",
+              "name": "Mobile / Story / Image",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "images/man-holding-razor.png",
+                "mode": "fill"
+              },
+              "width": "fill_container",
+              "height": 310
+            },
+            {
+              "type": "frame",
+              "id": "IhDHs",
+              "name": "Mobile / Story / Copy",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "padding": [
+                32,
+                24
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "id": "XGaJ5",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Mobile / Story / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "06  /  В РУКЕ"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "A6cQ5H",
+                  "name": "Mobile / Story / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Её хочется рассматривать.",
+                  "lineHeight": 0.94,
+                  "fontFamily": "$font-display",
+                  "fontSize": 44,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "nOZTS",
+                  "name": "Mobile / Story / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Масштаб, фактура, блеск металла — вещь раскрывается не сразу.",
+                  "lineHeight": 1.38,
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "ECwmQ",
+                  "name": "Mobile / Story / Rule",
+                  "fill": "$line-subtle",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "FSC5g",
+                  "name": "Mobile / Story / Note",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "K8LXM4",
+                      "name": "Mobile / Story / Note / Value",
+                      "fill": "$accent-brass",
+                      "content": "01",
+                      "fontFamily": "$font-display",
+                      "fontSize": 28,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Tq8Us",
+                      "name": "Mobile / Story / Note / Copy",
+                      "fill": "$text-muted",
+                      "content": "ЭКЗЕМПЛЯР  /  ВРУЧНУЮ",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1.1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rSn3Q",
+          "name": "Mobile / Final CTA",
+          "width": "fill_container",
+          "height": 520,
+          "fill": "$surface-2",
+          "layout": "vertical",
+          "gap": 26,
+          "padding": [
+            56,
+            24
+          ],
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Jpxmi",
+              "name": "Mobile / Final CTA / Copy",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 15,
+              "children": [
+                {
+                  "id": "IzgSo",
+                  "type": "ref",
+                  "ref": "fgqAW",
+                  "name": "Mobile / Final CTA / Label",
+                  "descendants": {
+                    "nroOL": {
+                      "content": "07  /  ЭКЗЕМПЛЯР"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "Znzf4",
+                  "name": "Mobile / Final CTA / Heading",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Одна вещь.\nОдин характер.",
+                  "lineHeight": 0.92,
+                  "fontFamily": "$font-display",
+                  "fontSize": 50,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "B61uF",
+                  "name": "Mobile / Final CTA / Body",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Запросите подробности и актуальную стоимость экземпляра.",
+                  "lineHeight": 1.38,
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "XW585",
+              "name": "Mobile / Final CTA / Action",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "IdFR5",
+                  "name": "Mobile / Final CTA / Price",
+                  "fill": "$text-muted",
+                  "content": "СТОИМОСТЬ  /  ПО ЗАПРОСУ",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 9,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1.2
+                },
+                {
+                  "id": "uMaDF",
+                  "type": "ref",
+                  "ref": "Mo3xH",
+                  "name": "Mobile / Final CTA / Button",
+                  "width": "fill_container",
+                  "descendants": {
+                    "Y2pRo": {
+                      "content": "Запросить экземпляр"
+                    }
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "v5SRG",
+                  "name": "Mobile / Final CTA / Contact",
+                  "fill": "$text-secondary",
+                  "content": "Ответим лично.",
+                  "fontFamily": "$font-body",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "TDcLr",
+          "name": "Mobile / Footer",
+          "width": "fill_container",
+          "height": 130,
+          "fill": "$bg-ink",
+          "layout": "vertical",
+          "gap": 10,
+          "padding": [
+            28,
+            24
+          ],
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "UKc1Y",
+              "name": "Mobile / Footer / Brand",
+              "fill": "$text-primary",
+              "content": "RAZOR / 01",
+              "fontFamily": "$font-mono",
+              "fontSize": 10,
+              "fontWeight": "normal",
+              "letterSpacing": 1.8
+            },
+            {
+              "type": "text",
+              "id": "Xue5h",
+              "name": "Mobile / Footer / Meta",
+              "fill": "$text-muted",
+              "content": "HANDMADE OBJECT  ·  TRADITIONAL SHAVING",
+              "fontFamily": "$font-mono",
+              "fontSize": 8,
+              "fontWeight": "normal",
+              "letterSpacing": 1.1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "bg-ink": {
+      "type": "color",
+      "value": "#0A0B0A"
+    },
+    "surface-1": {
+      "type": "color",
+      "value": "#111412"
+    },
+    "surface-2": {
+      "type": "color",
+      "value": "#171A17"
+    },
+    "surface-3": {
+      "type": "color",
+      "value": "#20241F"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#F2EEE6"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#B0AEA6"
+    },
+    "text-muted": {
+      "type": "color",
+      "value": "#777A73"
+    },
+    "line-subtle": {
+      "type": "color",
+      "value": "#2A2E29"
+    },
+    "accent-brass": {
+      "type": "color",
+      "value": "#C58A4E"
+    },
+    "accent-brass-light": {
+      "type": "color",
+      "value": "#E2B77D"
+    },
+    "accent-dark": {
+      "type": "color",
+      "value": "#19120B"
+    },
+    "font-display": {
+      "type": "string",
+      "value": "Playfair Display"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Funnel Sans"
+    },
+    "font-mono": {
+      "type": "string",
+      "value": "IBM Plex Mono"
+    },
+    "space-xs": {
+      "type": "number",
+      "value": 8
+    },
+    "space-sm": {
+      "type": "number",
+      "value": 12
+    },
+    "space-md": {
+      "type": "number",
+      "value": 20
+    },
+    "space-lg": {
+      "type": "number",
+      "value": 32
+    },
+    "space-xl": {
+      "type": "number",
+      "value": 48
+    },
+    "space-2xl": {
+      "type": "number",
+      "value": 80
+    },
+    "space-3xl": {
+      "type": "number",
+      "value": 128
+    }
+  },
+  "fileToken": "6464072d-3dfe-4189-aee7-b91a0438cb8f"
+}
